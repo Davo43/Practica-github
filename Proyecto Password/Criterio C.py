@@ -53,3 +53,5 @@ elif longitud == 8:
         errores+errores=="Error en caracter 8"
 else:
     print("Introduce una longitud correcta")
+
+print(errores)
