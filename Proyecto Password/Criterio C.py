@@ -65,6 +65,4 @@ else:
         print("El password es correcto")
     else:
         print("El password no es correcto")
-        print("Errores encontrados:")
-        print(errores)
-
+        print("Errores encontrados:",errores )
