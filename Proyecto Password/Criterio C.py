@@ -68,4 +68,3 @@ else:
         print("Errores encontrados:")
         print(errores)
 
-    print("Aciertos:", acierto)
